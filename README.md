@@ -131,16 +131,3 @@ Das Projekt verwendet Vite für den Build-Prozess. Der kompilierte Code wird in 
 - **reflect-metadata** - Reflection-Unterstützung
 - **ts-results-es** - Result-Type für Fehlerbehandlung
 
-## Lizenz
-
-Eclipse Public License 2.0 (EPL-2.0)
-
-Copyright (c) 2023 Contributors to the Eclipse Foundation
-
-## Mitwirkende
-
-Smart City Jena
-
-## Weitere Informationen
-
-Weitere Details zur EGenericType-Implementierung finden sich in [EGENERIC_TYPE_CHANGES.md](./EGENERIC_TYPE_CHANGES.md).
