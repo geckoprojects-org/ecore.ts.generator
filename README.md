@@ -1,3 +1,7 @@
+> [!CAUTION]
+> **This repository is deprecated and archived.**
+> It is no longer maintained. Development continues in [eclipse-fennec/emf.ts.codegen](https://github.com/eclipse-fennec/emf.ts.codegen).
+
 # TypeScript Model Generator
 
 Ein TypeScript-basierter Generator für Ecore-Modelle, der aus Ecore-Modelldefinitionen TypeScript-Code erzeugt.
@@ -130,4 +134,3 @@ Das Projekt verwendet Vite für den Build-Prozess. Der kompilierte Code wird in 
 - **id128** - UUID-Generierung
 - **reflect-metadata** - Reflection-Unterstützung
 - **ts-results-es** - Result-Type für Fehlerbehandlung
-
